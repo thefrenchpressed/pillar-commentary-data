@@ -65,13 +65,13 @@ Source: the transcription served by
 addresses it by USFM book code and chapter. Meyer died in 1929 and the work was
 published 1914–18, so it is public domain in the United States.
 
-Built by `Scripts/import_commentary_fbmeyer.py` in the app repo. 973 of the
-Bible's 1,189 chapters, 1,940 daily portions, ~384,000 words, 62 of 66 books.
+Built by `Scripts/import_commentary_fbmeyer.py` in the app repo. 962 of the
+Bible's 1,189 chapters, 1,916 daily portions, ~378,000 words, 62 of 66 books.
 
 **It is a devotional commentary and it does not cover everything.** Absent
 entirely: 1 Chronicles, Song of Solomon, Lamentations, Nahum. Thin where a
 devotional writer would thin out: Ezekiel 9/48, Ecclesiastes 4/12,
-2 Chronicles 11/36, Proverbs 16/31, Jeremiah 27/52. The New Testament is
+2 Chronicles 11/36, Proverbs 16/31, Jeremiah 16/52. The New Testament is
 complete — all 27 books, every chapter.
 
 Each portion is stored under its first verse, and its text begins
@@ -82,7 +82,7 @@ which the chapter-scoped block header alone cannot show.
 
 `previousChapterReference` / `nextChapterReference` point at the previous and
 next *covered* chapter rather than at n-1 and n+1, so chapter navigation steps
-over the 216 gaps instead of into them.
+over the 227 gaps instead of into them.
 
 Two source quirks are corrected on import and are worth knowing about if you
 re-derive this from the same pages: possessives arrive split (`Lord' s`) and
